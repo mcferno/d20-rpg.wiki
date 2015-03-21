@@ -1,0 +1,1 @@
+Welcome to the d20-rpg wiki!
